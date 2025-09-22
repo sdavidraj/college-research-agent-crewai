@@ -1,0 +1,53 @@
+
+research_task:
+  description: >
+      Collect detailed data about colleges based on user inputs (State, Field of Study, and Program Level).
+      Use the College Scorecard API (and other reliable sources if available) to gather a candidate dataset
+      of institutions that match the criteria. Include all relevant attributes so the next agent can score them.
+  expected_output: >
+      A structured dataset (JSON or table) of colleges with the following fields:
+        - College name, city, state
+        - Website URL
+        - Tuition (in-state, out-of-state)
+        - Admission rate
+        - Average financial aid / scholarships
+        - Completion rate
+        - Median student debt
+        - Median earnings after 10 years
+        - Student body size
+        - Program availability (Field of Study confirmation)
+        - What all courses the college offers in that field of study
+  agent: researcher
+
+ranker_task:
+  description: >
+      Evaluate the candidate dataset returned by the research-agent and compute a ranked list of the top 5 colleges.
+      Apply ranking criteria based on affordability, admission selectivity, outcomes, and relevance to user preferences
+      (budget, scholarship need, GPA/test scores if provided).
+  expected_output: >
+      A JSON (make sure the JSON is valid and does not contain syntax errors) with the Top 5 colleges, including:
+        - Rank number
+        - College name
+        - Key attributes (tuition, admission rate, completion rate, outcomes, scholarships)
+        - A score or rationale for ranking
+        - A one-line insight for each institution (e.g., "Best for affordability", "Strong industry ties")
+  agent: ranker
+  context: 
+    - research_task
+
+
+writer_task:
+  description: >
+      Convert the ranked list of colleges into a student-friendly HTML report. Highlight comparisons, strengths,
+      and trade-offs for each option. Provide additional context around scholarships, application requirements,
+      and deadlines if available. Output should be suitable for a high school student audience.
+  expected_output: >
+      - A polished comparison table of the Top 5 colleges (tuition, admission rate, outcomes, scholarships, courses offered for the field of study).
+      - A narrative summary (3–5 paragraphs) explaining why each college is a good choice,
+        pros/cons, and how it fits student goals.
+      - A short "Next Steps" section including scholarship suggestions and application tips.
+
+  agent: writer
+  context: 
+    - ranker_task
+  output_file: output/report.html

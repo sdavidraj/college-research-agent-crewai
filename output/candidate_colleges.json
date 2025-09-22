@@ -1,0 +1,69 @@
+{
+  "Top5Colleges": [
+    {
+      "Rank": 1,
+      "College": "Georgia Tech Georgia Institute of Technology",
+      "Attributes": {
+        "Tuition": "$10,258 (in-state), $33,794 (out-of-state)",
+        "AcceptanceRate": "21%",
+        "GraduationRate": "86%",
+        "Outcomes": "High employment rate, strong industry connections, notable faculty",
+        "Scholarships": "Generous merit-based scholarships, need-based aid available"
+      },
+      "RankingScore": 9.5,
+      "Insight": "Best for affordability combined with strong technical reputation and employment outcomes"
+    },
+    {
+      "Rank": 2,
+      "College": "Kennesaw State University",
+      "Attributes": {
+        "Tuition": "$7,394 (in-state), $22,278 (out-of-state)",
+        "AcceptanceRate": "64%",
+        "GraduationRate": "52%",
+        "Outcomes": "Growing industry presence, good internship opportunities",
+        "Scholarships": "Multiple scholarships and aid programs"
+      },
+      "RankingScore": 8.8,
+      "Insight": "Great for affordability and solid program quality for budget-conscious students"
+    },
+    {
+      "Rank": 3,
+      "College": "Savannah College of Art and Design (SCAD) Atlanta",
+      "Attributes": {
+        "Tuition": "$38,000 per year",
+        "AcceptanceRate": "78%",
+        "GraduationRate": "76%",
+        "Outcomes": "Strong industry connections in design and architecture",
+        "Scholarships": "Limited merit scholarships, substantial financial aid options"
+      },
+      "RankingScore": 7.9,
+      "Insight": "Ideal for students seeking specialized design-focused architectural programs with industry ties"
+    },
+    {
+      "Rank": 4,
+      "College": "Georgia Southern University",
+      "Attributes": {
+        "Tuition": "$6,852 (in-state), $17,664 (out-of-state)",
+        "AcceptanceRate": "80%",
+        "GraduationRate": "56%",
+        "Outcomes": "Emerging architecture program with regional employment prospects",
+        "Scholarships": "Various merit and need-based scholarships"
+      },
+      "RankingScore": 7.5,
+      "Insight": "Affordable option with promising growth in architecture and related fields"
+    },
+    {
+      "Rank": 5,
+      "College": "University of Georgia",
+      "Attributes": {
+        "Tuition": "$12,080 (in-state), $31,120 (out-of-state)",
+        "AcceptanceRate": "45%",
+        "GraduationRate": "83%",
+        "Outcomes": "Strong regional reputation, good alumni network",
+        "Scholarships": "Several scholarships and grants for qualified students"
+      },
+      "RankingScore": 7.2,
+      "Insight": "Reputable university with good outcomes, suitable for students valuing regional prestige"
+    }
+  ]
+}
